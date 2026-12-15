@@ -1,4 +1,6 @@
 
+![Banner Eduardo](./fundo03.png)
+
 # Olá, eu sou Eduardo!
 
 ## Sobre mim
