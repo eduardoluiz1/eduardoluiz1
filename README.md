@@ -54,3 +54,23 @@ Tenho interesse em tecnologia, programação e desenvolvimento de projetos na á
 
 - **IoT e Inteligência Artificial:** desenvolvimento de soluções utilizando dispositivos conectados e algoritmos de aprendizado de máquina, incluindo Naive Bayes.
 - **Mercado financeiro:** criação de ferramentas para análise do mercado de ações utilizando Python.
+
+- ---
+
+## Tecnologias em aprendizado
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,html,css,react,typescript" />
+</p>
+
+## Ferramentas de desenvolvimento
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=github,vscode" />
+</p>
+
+## Ferramentas de projetos industriais
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=github,vscode" />
+</p>
