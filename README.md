@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**eduardoluiz1/eduardoluiz1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, eu sou Eduardo!
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho experiencia de vida de como projetista industrial. 
+
+Meus conhecimentos como projetista são: 
+- Leitura e interpretação de desenhos
+- Treinamento de equipes
+- Desenvolvimento de produtos
+- Desenhos em 3D e detalhamentos em Autocad, Solidworks e Inventor
+- Gestão de equipes e projetos
+- Experiencia com configuração e impressão 3D voltado para desenvolvimento e prototipagem.
+  
+Estou iniciando minha jornada no desenvolvimento de software.
+
+Tenho interesse em tecnologia, programação e desenvolvimento de projetos na área.
+
+## Objetivos
+
+- Aprender Python
+- Aprender C
+- Desenvolver aplicações
+- Transformar ideias em projetos reais
+
