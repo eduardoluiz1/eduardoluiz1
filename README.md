@@ -1,5 +1,5 @@
 
-![Banner Eduardo](./fundo03.png)
+![Banner Eduardo](images/fundo03.png)
 
 # Olá, eu sou Eduardo!
 
@@ -69,8 +69,26 @@ Tenho interesse em tecnologia, programação e desenvolvimento de projetos na á
   <img src="https://skillicons.dev/icons?i=github,vscode" />
 </p>
 
-## Ferramentas de projetos industriais
+
+## Ferramentas de desenvolvimento industrial
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=github,vscode" />
+  <img src="./icones/autodesk.svg" width="55" height="55" alt="Autodesk">
+  &nbsp;&nbsp;
+  <img src="./icones/solidworks.svg" width="55" height="55" alt="SolidWorks">
+  &nbsp;&nbsp;
+  <img src="./icones/creality.svg" width="55" height="55" alt="Creality">
+</p>
+
+
+## Contato
+
+<p align="left">
+  <a href="https://github.com/eduardoluiz1">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/eduardolpsa/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
